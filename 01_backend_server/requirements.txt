@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-multipart
+aiofiles
+opencv-python
+numpy
+ultralytics
+python-dotenv
+python-magic
+alembic
