@@ -1,0 +1,14 @@
+torch
+torchvision
+timm>=1.0.0
+transformers
+peft
+bitsandbytes
+accelerate
+gradio
+matplotlib
+numpy
+pandas
+pyarrow
+pillow
+safetensors

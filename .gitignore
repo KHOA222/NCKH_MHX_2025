@@ -1,0 +1,20 @@
+# Data & Large files
+chest-xrays-indiana-university/
+mimic-cxr/01_raw_data/
+mimic-cxr/02_processed_data/
+mimic-cxr/03_image_text_matching/
+mimic-cxr/*.zip
+indiana_test_sample/
+outputs/
+outputs_v2/
+
+# Environments & IDEs
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.codex/
+.junie/
+.agents/
