@@ -1,0 +1,29 @@
+# Data & Datasets
+version1/processed/
+version1/finetune_data/
+version1/data/
+version1/*.json
+version1/*.zip
+version1/*metrics_report.csv
+version2/final_dataset/
+version2/finetune_data/
+version2/*.json
+
+# Model Checkpoints & Weights
+version1/bartpho_finetuned/
+version2/bartpho_finetuned/
+version2/bartpho_finetuned_improved/
+version2/bartpho_finetuned_tuned_v2/
+version2/bartpho_finetuned_improved_smoke/
+*.bin
+*.safetensors
+*.pt
+
+# Virtual Environments & Caches
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.tmp_gradio/
